@@ -1,3 +1,4 @@
+```yml
 ---
 # Example config file for Grout
 
@@ -12,3 +13,4 @@ hotkey: CTRL+ALT+S
 
 # Hotkey to activate grid for a quick resize. Grid will automatically close after resize operation. Un-comment to activate.
 #hotkey_quick_resize: CTRL+ALT+Q
+```
