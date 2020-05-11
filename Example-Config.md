@@ -11,7 +11,7 @@ window_padding: 10
 # Hotkey to activate grid. Valid modifiers are CTRL, ALT, SHIFT, WIN
 hotkey: CTRL+ALT+S
 
-# Hotkey to activate grid for a quick resize. Grid will automatically close after resize operation.
-# Remove comment to activate.
+# Hotkey to activate grid for a quick resize. Grid will automatically
+# close after resize operation. Remove comment to activate.
 #hotkey_quick_resize: CTRL+ALT+Q
 ```
